@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: unzip -oq MioSub-2.0.0-source.zip
+      - run: unzip -oq MioSub-2.1.2-source.zip
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -19,3 +19,4 @@ jobs:
         with:
           name: MioSub-debug
           path: app/build/outputs/apk/debug/*.apk
+

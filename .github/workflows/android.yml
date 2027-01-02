@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: unzip -oq MioSub-3.2.0-source.zip
+      - run: unzip -oq MioSub-4.0.1-source.zip
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
